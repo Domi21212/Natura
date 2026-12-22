@@ -6,7 +6,8 @@
 
 ## Vor dem Posten bestätigen
 - NATURA ist im EU-Informationssystem registriert und die Referenznummer liegt vor (Angabe aus dem Betrieb, hier nicht geprüft).
-- Die Erklärung deckt das Holz der Mandanten ab (Folien 6 und 7). Handelt NATURA als Bevollmächtigte: schriftliche Vollmacht und Erklärung je Waldbesitzer klären.
+- Verkaufswege (Angabe aus dem Betrieb, 22.12.2026): Selbstwerbung läuft über die Nummer von NATURA. Verkauf im Auftrag braucht die Nummer des Mandanten, NATURA unterstützt mit Vollmacht.
+- Klären, ob die eigene Erklärung alle Selbstwerbungsflächen abdeckt.
 - Referenznummer und Prüfnummer nicht im Beitrag zeigen.
 
 ## Frist
