@@ -1,0 +1,62 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><title>EUDR-Karussell</title><style>
+@font-face{font-family:M;src:url(assets/merriweather-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:S;src:url(assets/merriweather-sans-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:S;src:url(assets/merriweather-sans-latin-700-normal.woff2);font-weight:700}
+:root{--g:#515c4e;--gd:#363f34;--b:#f7e4bc;--p:#f6f2e9;--l:#d9d2c0}
+*{box-sizing:border-box;margin:0}body{background:#999}
+section{width:1080px;height:1350px;position:relative;overflow:hidden;font:400 42px/1.45 S;color:var(--gd);background:var(--p);padding:120px 110px 170px;display:flex;flex-direction:column;justify-content:center}
+.dark{background:var(--g);color:var(--p)}
+h1,h2{font-family:M;font-weight:700;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:112px;line-height:1.12;color:var(--b)}h2{font-size:80px;line-height:1.18}.dark h2{color:var(--b)}
+p{margin-top:40px;text-wrap:pretty}
+footer{position:absolute;left:110px;right:110px;bottom:70px;display:flex;justify-content:space-between;align-items:center;font-size:32px;color:var(--g)}
+.dark footer,.photo footer{color:var(--b)}
+.photo{color:var(--p);background-size:cover;justify-content:flex-end}.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(38,45,36,.15) 0,rgba(38,45,36,.1) 38%,rgba(38,45,36,.9) 68%,rgba(38,45,36,.97) 100%)}
+.photo>*{position:relative}.photo footer{position:absolute}
+.num{justify-content:flex-start;padding-top:110px}.num>*{position:relative}.num footer{position:absolute;bottom:42px}.bild{position:absolute!important;left:0;right:0;top:0;height:1220px;background:linear-gradient(180deg,rgba(38,45,36,.95) 0,rgba(38,45,36,.88) 42%,rgba(38,45,36,0) 68%),url(assets/stirn.jpg) -265px -647px/1400px 1867px}
+.goods{display:flex;flex-wrap:wrap;gap:18px;margin-top:56px}.goods span{border:3px solid var(--g);border-radius:60px;padding:12px 32px;font-size:38px}.goods .on{background:var(--g);color:var(--b);font-weight:700}
+.steps{margin-top:64px;display:grid;gap:0}.st{display:grid;grid-template-columns:92px 1fr;gap:36px;padding-bottom:52px;position:relative}.st:last-child{padding-bottom:0}
+.st i{font:700 44px/92px M;width:92px;height:92px;border-radius:50%;background:var(--g);color:var(--b);text-align:center;z-index:1}
+.st:not(:last-child)::before{content:"";position:absolute;left:44px;top:80px;bottom:0;width:4px;background:var(--l)}
+.st b,.ck b,.row b{display:block;font-size:44px;line-height:1.3}.st div{padding-top:6px}
+.ck{display:grid;grid-template-columns:76px 1fr;gap:32px;margin-top:46px;align-items:start}.ck svg{width:76px;height:76px}
+.row{border-top:3px solid var(--l);padding:38px 0;}.rows{margin-top:56px;border-bottom:3px solid var(--l)}.row span{display:block;margin-top:6px}.row.hi{background:var(--g);color:var(--p);margin:0 -36px;padding:38px 36px;border-radius:18px;border:0}.row.hi b{color:var(--b)}.row.hi+.row{border-top:0}
+.row.hi+.row.hi{margin-top:20px}.eng .row{padding-top:32px;padding-bottom:32px}
+.small{font-size:32px;line-height:1.45;opacity:.85}
+</style></head><body>
+<section class="photo" style="background-image:url(assets/cover.jpg);background-size:2240px 1680px;background-position:-640px -250px">
+<div style="position:absolute;left:0;right:0;top:0;height:180px;background:var(--g);display:flex;align-items:center;justify-content:center"><img src="assets/logo_quer.png" style="width:430px" alt="NATURA Waldservice GmbH"></div>
+<h1>EUDR?<br>Wir sind registriert.</h1><p style="margin-top:28px">Was die neue EU-Regel für Ihren Holzverkauf bedeutet.</p><footer></footer></section>
+
+<section class="dark num"><div class="bild"></div>
+<h2>Ab 30. Dezember 2026 braucht verkauftes Holz eine Nummer.</h2><p>Das gilt auch für kleine Privatwälder und kleine Mengen.</p><footer></footer></section>
+
+<section><h2>Was ist die EUDR?</h2><p>Die EU-Verordnung gegen Entwaldung. Bestimmte Waren dürfen nur verkauft werden, wenn dafür kein Wald verschwunden ist und alles legal lief.</p>
+<div class="goods"><span class="on">Holz</span><span>Rind</span><span>Soja</span><span>Kaffee</span><span>Kakao</span><span>Palmöl</span><span>Kautschuk</span></div><footer></footer></section>
+
+<section class="dark"><h2>Warum trifft das auch den Wald vor der Haustür?</h2><p>Deutschland gilt als Land mit geringem Entwaldungsrisiko. Das macht die Prüfung einfacher.</p><p><b>Die Erklärung bleibt trotzdem Pflicht.</b></p><footer></footer></section>
+
+<section><h2>So kommt Holz zu seiner Nummer</h2><div class="steps">
+<div class="st"><i>1</i><div><b>Registrieren</b>im EU-Informationssystem</div></div>
+<div class="st"><i>2</i><div><b>Erklärung abgeben</b>vor dem Verkauf des Holzes</div></div>
+<div class="st"><i>3</i><div><b>Referenznummer erhalten</b>und an den Käufer weitergeben</div></div></div><footer></footer></section>
+
+<section class="dark"><h2>Wir sind vorbereitet</h2>
+<div class="ck">CK<div><b>Registriert</b>im EU-Informationssystem</div></div>
+<div class="ck">CK<div><b>Eigene Referenznummer</b>für Holz, das wir auf dem Stock kaufen und selbst ernten</div></div>
+<div class="ck">CK<div><b>Hilfe für Mandanten</b>Mit Ihrer Vollmacht unterstützen wir Sie bei Ihrer eigenen Nummer</div></div><footer></footer></section>
+
+<section class="eng"><h2>Wessen Nummer gilt?</h2><div class="rows">
+<div class="row hi"><b>Wir kaufen Ihr Holz auf dem Stock</b><span>Unsere Nummer gilt.</span></div>
+<div class="row hi"><b>Wir verkaufen in Ihrem Auftrag</b><span>Ihre Nummer. Mit Vollmacht helfen wir.</span></div>
+<div class="row"><b>Sie verkaufen selbst</b><span>Ihre Nummer gilt.</span></div>
+<div class="row"><b>Brennholz für den eigenen Ofen</b><span>Keine Nummer nötig.</span></div></div><footer></footer></section>
+
+<section class="dark" style="text-align:center;align-items:center"><img src="assets/logo_quer.png" style="width:640px;margin-bottom:84px" alt="">
+<h2>Kommen Sie gut ins neue Jahr.</h2><p>Fragen zur EUDR oder zur Vollmacht?<br>Rufen Sie uns an.</p><p style="font:700 64px/1.2 M;color:var(--b);margin-top:32px">02872 8002-50</p>
+<p class="small" style="margin-top:80px">Stand: 22.12.2026. Allgemeine Information,<br>keine Rechtsberatung.</p><footer></footer></section>
+<script>
+const ck='<svg viewBox="0 0 76 76"><circle cx="38" cy="38" r="35" fill="none" stroke="#f7e4bc" stroke-width="4"/><path d="M22 39l11 12 22-25" fill="none" stroke="#f7e4bc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+document.querySelectorAll('.ck').forEach(e=>e.innerHTML=e.innerHTML.replace('CK',ck));
+const s=[...document.querySelectorAll('section')];s.forEach((e,i)=>e.querySelector('footer').innerHTML=`<span>@naturawaldservice</span><span>${i+1}/${s.length}</span>`);
+</script></body></html>
